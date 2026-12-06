@@ -4,10 +4,18 @@ import { politeFetch } from "./http.js";
 const SCHEDULE_URL =
   "https://bookwalker.jp/schedule/?qsto=st1&qnot_bnst=1&detail=0&page=";
 
-const GENRE_BY_TAG_CLASS = {
-  "a-tag-LN": "ラノベ",
-  "a-tag-other": "新文芸",
-};
+// Old schedule design (pre-2026-12) used .m-book-item cards with
+// span.a-tag-LN / span.a-tag-other genre tags. Kept for reference:
+// const ITEM_SELECTOR = ".m-book-item";
+// const GENRE_BY_TAG_CLASS = {
+//   "a-tag-LN": "ラノベ",
+//   "a-tag-other": "新文芸",
+// };
+
+// Current schedule design uses .t-c-grid-shelf__item cards with
+// li.t-o-genre-label labels.
+const ITEM_SELECTOR = ".t-c-grid-shelf__item";
+const GENRE_LABELS = new Set(["ラノベ", "新文芸"]);
 
 const MAX_PAGES_SAFETY_CAP = 50;
 
@@ -19,7 +27,7 @@ async function crawlSchedulePages({ log = () => {} } = {}) {
     log(`Fetching schedule page ${page}: ${url}`);
     const html = await politeFetch(url);
     const $ = cheerio.load(html);
-    const blocks = $(".m-book-item");
+    const blocks = $(ITEM_SELECTOR);
 
     if (blocks.length === 0) {
       log(`Page ${page} has no items, stopping pagination.`);
@@ -28,16 +36,18 @@ async function crawlSchedulePages({ log = () => {} } = {}) {
 
     blocks.each((_, el) => {
       const $el = $(el);
-      const genreClass = Object.keys(GENRE_BY_TAG_CLASS).find(
-        (cls) => $el.find(`span.${cls}`).length > 0
-      );
-      if (!genreClass) return; // not ラノベ/新文芸 (e.g. 画集/ゲーム) - skip
+      const genreTag = $el
+        .find(".t-o-genre-label")
+        .toArray()
+        .map((label) => $(label).text().trim())
+        .find((text) => GENRE_LABELS.has(text));
+      if (!genreTag) return; // not ラノベ/新文芸 (e.g. 画集/ゲーム) - skip
 
       const uuid = $el.find("[data-uuid]").first().attr("data-uuid");
       if (!uuid) return;
 
       if (!items.has(uuid)) {
-        items.set(uuid, GENRE_BY_TAG_CLASS[genreClass]);
+        items.set(uuid, genreTag);
       }
     });
 
