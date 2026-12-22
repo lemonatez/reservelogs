@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "series": [
     {
       "seriesId": "557677",
@@ -213,7 +213,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -262,6 +262,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 11
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 5
             }
           ]
         }
@@ -467,7 +471,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -516,6 +520,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 8
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 5
             }
           ]
         }
@@ -616,7 +624,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -665,6 +673,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 8
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 10
             }
           ]
         }
@@ -1345,7 +1357,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -1394,6 +1406,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 8
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 5
             }
           ]
         }
@@ -1770,7 +1786,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -1814,6 +1830,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -2955,7 +2975,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -3000,6 +3020,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 4
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 5
             }
           ]
         }
@@ -3517,7 +3541,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -3546,6 +3570,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -4609,7 +4637,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -4658,6 +4686,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 10
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 7
             }
           ]
         }
@@ -5115,7 +5147,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -5164,6 +5196,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -5240,7 +5276,7 @@
             }
           ],
           "firstSeenDate": "2026-11-28",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-28",
@@ -5321,6 +5357,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 3
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 5
             }
           ]
         }
@@ -6261,6 +6301,35 @@
               "reservationNumber": 1
             }
           ]
+        },
+        {
+          "productUuid": "8337f093-12bc-4e1d-b0e7-feee241c7957",
+          "titleName": "望み通り、捨てられましょう2",
+          "lightNovelType": "新文芸",
+          "publisher": "TOブックス",
+          "priceBeforeTax": 1360,
+          "priceAfterTax": 1496,
+          "synopsis": "「ずっと、僕の大切な妻でいてくださいね？」\n契約結婚のはずなのに、ラスボス公爵様からの愛が甘くて重い!?　\n天然な元意地悪姉×不器用なラスボス公爵の\nピュアラブファンタジー第2巻！\n\n書き下ろし番外編収録！\nコミカライズ企画進行中！\n\n\n順調に契約結婚の日々を重ねるオリビアは、レインと共に南のレグリアへ小旅行に出掛けていた。夫婦水入らずの時間を過ごしたいという彼の希望で、のんびりとボートで湖を巡ったり、煌めく流星群を眺めたりとかけがえのない時間を過ごす。彼とは契約として一緒にいるけれど、それ以上に大事な人になってしまった……そんな悩みの中で出会ったのは、かつての侍女！？　実家である公爵家の没落ぶりを知らされる。さらに、そこへ王家から慰労会への招待が届く。どうも義妹・リアーナが、国王と一緒に何かを企んでいるらしくーー？\n契約結婚のはずなのに、ラスボス公爵様からの愛が甘くて重い!?　天然な元意地悪姉×不器用なラスボス公爵のピュアラブファンタジー第2巻！",
+          "originalPublicationDate": null,
+          "saleDate": "2027-03-01",
+          "staff": [
+            {
+              "name": "江東　しろ",
+              "role": "著"
+            },
+            {
+              "name": "桜花舞",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
+            }
+          ]
         }
       ]
     },
@@ -6466,6 +6535,35 @@
             },
             {
               "date": "2026-06-30",
+              "reservationNumber": 1
+            }
+          ]
+        },
+        {
+          "productUuid": "3b8eedaf-2f3e-4e2f-a9e7-729173047811",
+          "titleName": "愛なんかいらない。幸せになれなくてもいい。～お母様、悪いけど私の為に悪者になって～3",
+          "lightNovelType": "新文芸",
+          "publisher": "TOブックス",
+          "priceBeforeTax": 1360,
+          "priceAfterTax": 1496,
+          "synopsis": "「家族を奪った報い、たんと味わってくださいね？」\n捨て身の悪役才女が一族を破滅へ誘【いざな】う、痛快逆行ファンタジー第三弾！\n本編完全書き下ろし！\n\n\n父と決別し、侯爵家の養子となったニルヴァーナは、\nルディルとの婚約を疑われ一波乱ありつつも、穏やかな日々を過ごしていた。\nしかし茶会の帰り道、暗殺者の襲撃に遭い、\n身を挺して彼女を守ったルディルが命を落としてしまう！\n失意の中、ニルヴァーナは過去に戻る『秘術』を見つけると、自らの命を生贄に逆行。\n襲撃を企てた黒幕からルディルを守るため、道連れにすると決意する！\n茶会で彼との関係を匂わせ、怒らせた令嬢たちの失言を引き出すと、\n悪女になりきり次々と罠を仕掛けていく。\n容疑者達を挑発し犯人を探る中、何故か令嬢たちが尊敬の眼差しを向けてきてーー？\n捨て身の悪役才女が家族の敵を破滅へ誘【いざな】う、痛快逆行ファンタジー第三弾！",
+          "originalPublicationDate": null,
+          "saleDate": "2027-03-01",
+          "staff": [
+            {
+              "name": "天冨七緒",
+              "role": "著"
+            },
+            {
+              "name": "鈴ノ助",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
               "reservationNumber": 1
             }
           ]
@@ -8432,7 +8530,7 @@
             }
           ],
           "firstSeenDate": "2026-10-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-21",
@@ -8660,6 +8758,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -11878,7 +11980,7 @@
             }
           ],
           "firstSeenDate": "2026-12-08",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-08",
@@ -11935,6 +12037,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -12456,7 +12562,7 @@
             }
           ],
           "firstSeenDate": "2026-11-07",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-07",
@@ -12620,6 +12726,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -14192,7 +14302,7 @@
             }
           ],
           "firstSeenDate": "2026-12-08",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-08",
@@ -14248,6 +14358,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -16412,7 +16526,7 @@
             }
           ],
           "firstSeenDate": "2026-11-25",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-25",
@@ -16504,6 +16618,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -16881,7 +16999,7 @@
             }
           ],
           "firstSeenDate": "2026-10-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-21",
@@ -17109,6 +17227,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -20499,7 +20621,7 @@
             }
           ],
           "firstSeenDate": "2026-10-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-21",
@@ -20727,6 +20849,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -20964,7 +21090,7 @@
             }
           ],
           "firstSeenDate": "2026-11-07",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-07",
@@ -21128,6 +21254,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -21365,7 +21495,7 @@
             }
           ],
           "firstSeenDate": "2026-11-25",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-25",
@@ -21457,6 +21587,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 1
             }
           ]
@@ -22199,7 +22333,7 @@
             }
           ],
           "firstSeenDate": "2026-11-07",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-07",
@@ -22363,6 +22497,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -22620,7 +22758,7 @@
             }
           ],
           "firstSeenDate": "2026-11-07",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-07",
@@ -22785,6 +22923,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -23041,7 +23183,7 @@
             }
           ],
           "firstSeenDate": "2026-11-07",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-07",
@@ -23206,6 +23348,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -23814,7 +23960,7 @@
             }
           ],
           "firstSeenDate": "2026-11-25",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-25",
@@ -23906,6 +24052,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -24466,6 +24616,35 @@
               "reservationNumber": 0
             }
           ]
+        },
+        {
+          "productUuid": "380a3497-3879-4efb-8120-6559c8fd2acc",
+          "titleName": "この世界の顔面偏差値が高すぎて目が痛い12",
+          "lightNovelType": "新文芸",
+          "publisher": "TOブックス",
+          "priceBeforeTax": 1360,
+          "priceAfterTax": 1496,
+          "synopsis": "シリーズ累計15万部突破！（紙＋電子）\n花【恋】より団子【ドタバタ】なお転婆令嬢が世界を動かす（？）無自覚愛されファンタジー、第十二弾！\nシリーズ大重版！\n書き下ろし巻末収録！\n\n\nヴァンドーム公爵家とのお茶会を終えた私。ようやくホッと一息……つけるはずもなく、兄様たちとの唐突な混浴イベントや晩餐会に向けたドレスアップなどで相変わらずてんてこまい！ 遂に始まった晩餐会では公爵夫人と初対面を果たした矢先、帝国から襲撃を受けてしまう！ 一刻も早く帝国の暴走を止めたい夫人が言うには、周囲の結界を強めるのが最善策！ しかもそのために私の力が必要らしい！？ そんなこんなで私たちは協力すべく、夫人と一緒にまずは海底神殿へ向かうことになって――。\n花【恋】より団子【ドタバタ】なお転婆令嬢が愛でられすぎて世界を動かす（？）無自覚愛されファンタジー！ 第十二弾！",
+          "originalPublicationDate": null,
+          "saleDate": "2027-03-01",
+          "staff": [
+            {
+              "name": "暁晴海",
+              "role": "著"
+            },
+            {
+              "name": "茶乃ひなの",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
+            }
+          ]
         }
       ]
     },
@@ -24756,6 +24935,35 @@
             {
               "date": "2026-08-31",
               "reservationNumber": 3
+            }
+          ]
+        },
+        {
+          "productUuid": "9e78f015-e9fc-4027-9c1e-f5cacd37762c",
+          "titleName": "没落伯爵令嬢は家族を養いたい10",
+          "lightNovelType": "新文芸",
+          "publisher": "TOブックス",
+          "priceBeforeTax": 1360,
+          "priceAfterTax": 1496,
+          "synopsis": "シリーズ累計50万部突破！（電子書籍を含む）\n\n「いま考えている方策を、すべてお話しいたします！」\n転生タフ令嬢の逆転ダイアリー第10巻！\n書き下ろし番外編2本収録！\nコミックス第1～4巻好評発売中！\n\n\n女性が爵位を名乗ることの実現を目指して歩み始めたゲルトルードが、国王陛下と王妃殿下から告げられたのは、魔力に関わる重大な秘密だった。今の制度が古き時代の悲劇から学び、人々を守るために生まれたと知ってもなお、彼女の意思は揺るがない！　新たな時代の流れを掴む提案を次々と披露。まずは貴族社会に流行を作り出すことで自分の発言力を増していこうと、「コード刺繍」を王妃殿下に献上し「トゥーランヒール」の普及に励む。さらに、新料理「からあげ」と「フライドポテト」も作ってみたところ、思わぬ効果が現れてしまって……？\n協力者ゲットにはまず胃袋から！？転生タフ令嬢の逆転ダイアリー10巻！",
+          "originalPublicationDate": null,
+          "saleDate": "2027-03-01",
+          "staff": [
+            {
+              "name": "ミコタにう",
+              "role": "著"
+            },
+            {
+              "name": "椎名咲月",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -25108,7 +25316,7 @@
             }
           ],
           "firstSeenDate": "2026-10-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-21",
@@ -25337,6 +25545,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -25689,7 +25901,7 @@
             }
           ],
           "firstSeenDate": "2026-12-08",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-08",
@@ -25746,6 +25958,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -26098,7 +26314,7 @@
             }
           ],
           "firstSeenDate": "2026-11-25",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-25",
@@ -26191,6 +26407,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -26518,6 +26738,35 @@
             },
             {
               "date": "2026-09-09",
+              "reservationNumber": 4
+            }
+          ]
+        },
+        {
+          "productUuid": "31a46f52-eb0f-4c06-aa3a-47fe4ad4b53d",
+          "titleName": "ティアムーン帝国物語２０～断頭台から始まる、姫の転生逆転ストーリー～",
+          "lightNovelType": "新文芸",
+          "publisher": "TOブックス",
+          "priceBeforeTax": 1360,
+          "priceAfterTax": 1496,
+          "synopsis": "シリーズ累計320万部突破!(紙+電子)\n各配信サイトにてTVアニメ絶賛配信中！\n最強の聖女タッグ成立ですわ！\nなんちゃって＆本物の聖女のタッグが挑む、歴史改変ファンタジー第20巻！\nコミックス13巻と同日発売！\n\n\n女神肖像画を描いた画家をついに突き止めたミーア。これで一件落着と胸をなで下ろすも、どうやらルシーナ司教が、商人組合から港町の統治権を奪おうと内紛を企んでいるらしい!?　市街地で開戦して、もし孫娘・ベルの血縁者が巻き込まれたら、ベルが生まれて来なくなる。そこで掲げた勝利条件は、敵も味方も死者ゼロであること！　親友・ラフィーナとともに、住民の避難を“訓練”に、騎士たちの決闘を“演劇”に仕立て上げようとするが──？　「絶対に犠牲者は、出しませんわ！」残り24時間以内で、戦場を劇場へと変えろ！　なんちゃって＆本物の聖女のタッグが挑む、歴史改変ファンタジー第20巻！",
+          "originalPublicationDate": null,
+          "saleDate": "2027-03-10",
+          "staff": [
+            {
+              "name": "餅月望",
+              "role": "著"
+            },
+            {
+              "name": "Gilse",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
               "reservationNumber": 4
             }
           ]
@@ -26879,7 +27128,7 @@
             }
           ],
           "firstSeenDate": "2026-10-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-15",
@@ -27132,6 +27381,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -27163,7 +27416,7 @@
             }
           ],
           "firstSeenDate": "2026-06-24",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-06-24",
@@ -27843,6 +28096,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -29927,7 +30184,7 @@
             }
           ],
           "firstSeenDate": "2026-06-24",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-06-24",
@@ -30608,6 +30865,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -30639,7 +30900,7 @@
             }
           ],
           "firstSeenDate": "2026-06-24",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-06-24",
@@ -31320,6 +31581,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -31355,7 +31620,7 @@
             }
           ],
           "firstSeenDate": "2026-06-24",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-06-24",
@@ -32036,6 +32301,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -32075,7 +32344,7 @@
             }
           ],
           "firstSeenDate": "2026-06-24",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-06-24",
@@ -32756,6 +33025,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -32787,7 +33060,7 @@
             }
           ],
           "firstSeenDate": "2026-06-24",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-06-24",
@@ -33467,6 +33740,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -36374,7 +36651,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -36394,6 +36671,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 1
             }
           ]
@@ -36491,7 +36772,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -36512,6 +36793,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 6
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -37534,7 +37819,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -37555,6 +37840,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 5
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 3
             }
           ]
         }
@@ -37917,11 +38206,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 6
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 4
             }
           ]
         }
@@ -43000,7 +43293,7 @@
             }
           ],
           "firstSeenDate": "2026-11-28",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-28",
@@ -43081,6 +43374,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 3
             }
           ]
         }
@@ -45566,7 +45863,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -45686,6 +45983,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -50075,7 +50376,7 @@
             }
           ],
           "firstSeenDate": "2026-11-07",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-07",
@@ -50240,6 +50541,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -50568,7 +50873,7 @@
             }
           ],
           "firstSeenDate": "2026-11-07",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-07",
@@ -50732,6 +51037,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -53728,7 +54037,7 @@
             }
           ],
           "firstSeenDate": "2026-07-08",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-07-08",
@@ -54360,6 +54669,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -57866,7 +58179,7 @@
             }
           ],
           "firstSeenDate": "2026-12-19",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-19",
@@ -57883,6 +58196,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 5
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 4
             }
           ]
         }
@@ -60552,7 +60869,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -60601,6 +60918,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 5
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 11
             }
           ]
         }
@@ -62612,7 +62933,7 @@
             }
           ],
           "firstSeenDate": "2026-07-14",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-07-14",
@@ -63220,6 +63541,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -66409,7 +66734,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -66454,6 +66779,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -71822,6 +72151,35 @@
               "reservationNumber": 2
             }
           ]
+        },
+        {
+          "productUuid": "b4f8b116-26b3-4ad8-81e3-9ac44b7301de",
+          "titleName": "転生したオバサンは、枯れヒロイン目指して仕事に生きます！5",
+          "lightNovelType": "新文芸",
+          "publisher": "TOブックス",
+          "priceBeforeTax": 1360,
+          "priceAfterTax": 1496,
+          "synopsis": "「若者の本分は勉学よね！」\n転生者の諍いも若きヒーローの苦悩も、受験とあわせてまるっと解決！？\n美少女の皮を被ったオバサンによる、望まぬロマンスファンタジー第五弾！\n\nシリーズ重版！\n書き下ろし番外編2本特別収録！\nコミカライズ企画進行中！\n\n\nこんなに曲者ぞろいとは……。各国の転生者を集めた会合で、教皇や情報屋とは、日本食を通じて仲良くなれたわ。いちゃもんをつけてきた王女にもどうにかこちらの思いは伝えられた。とりあえず一件落着かしら。そんなことより私は受験勉強に忙しいの。脳が若いとするする覚えられてやりがいがあるわ。王命でもあるから、絶対に飛び級で学院試験に受からなくちゃ。それなのに──受験当日にまたもや襲われちゃった！？　助けてくれた彼は、もしやゲームのもう一人の主人公【ヒーロー】？？",
+          "originalPublicationDate": null,
+          "saleDate": "2027-03-01",
+          "staff": [
+            {
+              "name": "風間レイ",
+              "role": "著"
+            },
+            {
+              "name": "アオイ冬子",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
+            }
+          ]
         }
       ]
     },
@@ -72181,6 +72539,35 @@
             {
               "date": "2026-10-07",
               "reservationNumber": 3
+            }
+          ]
+        },
+        {
+          "productUuid": "9281e375-4573-4fa5-a5d5-ca7f64c266a6",
+          "titleName": "捨てられ公爵夫人は、平穏な生活をお望みのようです6【電子書籍限定書き下ろしSS付き】",
+          "lightNovelType": "新文芸",
+          "publisher": "TOブックス",
+          "priceBeforeTax": 1360,
+          "priceAfterTax": 1496,
+          "synopsis": "【電子書籍限定書き下ろしSS】付き！\nシリーズ大重版！\nシリーズ累計100万部（紙＋電子）突破！\nコミカライズ第３巻＆ドラマCD発売中！\n\n「あなたは、私の友達だから！」\n領民の今と未来を守るため、迫られる決断の時ーー\nしたたか夫人の領地改革ヒューマン・ファンタジー、激動の第六弾。\n\n書き下ろし番外編巻末収録！\n\n\nロマーナ商会の大商隊も訪れ、賑わいを見せる二年目の収穫祭。\nメルフィーナも、オルドランド家の面々やセレーネと一緒にお祭りを満喫していた。\n距離を取りたかったはずの攻略対象たちとの穏やかな日々の中、ユリウスから突如王都への帰還を申し出られる。\nともにエンカー地方の発展を担ってきた彼の旅立ちを寂しがりつつも、だからこそ気持ちよく送り出してあげたい。\n彼と仲の良かったレナの引き取りもかねて、メルト村へと向かうが……\nとある事件によって、平和なひと時は破られる。\n魔物とは、魔力とは、そして象牙の塔の思惑とは――。\nユリウスの秘密が明かされた時、領民の今と未来を守るため、非情な決断を迫られることになりーー\nしたたか夫人の領地改革ヒューマン・ファンタジー、激動の第六弾。",
+          "originalPublicationDate": null,
+          "saleDate": "2027-03-10",
+          "staff": [
+            {
+              "name": "カレヤタミエ",
+              "role": "著"
+            },
+            {
+              "name": "駒田ハチ",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 5
             }
           ]
         }
@@ -76480,7 +76867,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -76501,6 +76888,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 6
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 7
             }
           ]
         }
@@ -76597,7 +76988,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -76618,6 +77009,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 7
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 6
             }
           ]
         }
@@ -77460,7 +77855,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -77481,6 +77876,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 16
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 18
             }
           ]
         }
@@ -87808,7 +88207,7 @@
             }
           ],
           "firstSeenDate": "2026-12-08",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-08",
@@ -87864,6 +88263,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -88185,7 +88588,7 @@
             }
           ],
           "firstSeenDate": "2026-11-07",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-07",
@@ -88350,6 +88753,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -98937,7 +99344,7 @@
             }
           ],
           "firstSeenDate": "2026-12-16",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-16",
@@ -98962,6 +99369,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -104386,6 +104797,35 @@
             {
               "date": "2026-10-31",
               "reservationNumber": 0
+            }
+          ]
+        },
+        {
+          "productUuid": "f9f43e7c-8a54-425f-91dc-05a681f01fa7",
+          "titleName": "さようなら、家族の皆さま4～不要だと捨てられた妻は、精霊王の愛し子でした～",
+          "lightNovelType": "新文芸",
+          "publisher": "TOブックス",
+          "priceBeforeTax": 1360,
+          "priceAfterTax": 1496,
+          "synopsis": "「この国を、貴方【無の精霊王】の好きにはさせません！」\n\n精霊に愛された不遇令嬢の生き直し爽快ファンタジー！第四弾！\n全編書き下ろしエピソード！\n\n\n風の神子となったミスティアは、アマーリエ達と共に充実した日々を過ごしていた。\n周囲からも認められ着実に地位を築き始めた矢先、\n封印されていたはずの『無の精霊王』がその結界を破り、\n王都を攻撃し始めたとの知らせが入る。\n破壊されていく街や息子・ランディが襲撃される様を\n目の当たりにした彼女は、抑え込んでいた怒りを爆発させた。\n「この国、そして大切なものに害なすものは、決して許しません！」\n神子として過ごす間に風魔法を更に極め、秘めていた力を開花させた彼女に怖いものは何もない！\n精霊に愛された不遇令嬢の生き直し爽快ファンタジー、第四弾！",
+          "originalPublicationDate": null,
+          "saleDate": "2027-03-01",
+          "staff": [
+            {
+              "name": "みなと",
+              "role": "著"
+            },
+            {
+              "name": "内河",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -111038,7 +111478,7 @@
             }
           ],
           "firstSeenDate": "2026-10-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-15",
@@ -111290,6 +111730,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -112183,11 +112627,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 32
             }
           ]
         }
@@ -115412,7 +115860,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -115432,6 +115880,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 6
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 6
             }
           ]
@@ -129028,7 +129480,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -129073,6 +129525,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -131587,7 +132043,7 @@
             }
           ],
           "firstSeenDate": "2026-09-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-09-11",
@@ -131967,6 +132423,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -139260,7 +139720,7 @@
             }
           ],
           "firstSeenDate": "2026-12-16",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-16",
@@ -139284,6 +139744,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -142278,7 +142742,7 @@
             }
           ],
           "firstSeenDate": "2026-10-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-15",
@@ -142531,6 +142995,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -142562,7 +143030,7 @@
             }
           ],
           "firstSeenDate": "2026-09-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-09-18",
@@ -142914,6 +143382,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -155747,7 +156219,7 @@
             }
           ],
           "firstSeenDate": "2026-12-19",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-19",
@@ -155763,6 +156235,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -155796,10 +156272,14 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -165414,7 +165894,7 @@
             }
           ],
           "firstSeenDate": "2026-10-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-15",
@@ -165667,6 +166147,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -165698,7 +166182,7 @@
             }
           ],
           "firstSeenDate": "2026-10-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-15",
@@ -165951,6 +166435,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -165982,7 +166470,7 @@
             }
           ],
           "firstSeenDate": "2026-10-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-15",
@@ -166235,6 +166723,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -166266,7 +166758,7 @@
             }
           ],
           "firstSeenDate": "2026-10-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-15",
@@ -166519,6 +167011,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -166550,7 +167046,7 @@
             }
           ],
           "firstSeenDate": "2026-10-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-15",
@@ -166803,6 +167299,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -166834,7 +167334,7 @@
             }
           ],
           "firstSeenDate": "2026-10-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-15",
@@ -167086,6 +167586,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -172954,7 +173458,7 @@
             }
           ],
           "firstSeenDate": "2026-10-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-21",
@@ -173183,6 +173687,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -173214,7 +173722,7 @@
             }
           ],
           "firstSeenDate": "2026-10-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-21",
@@ -173442,6 +173950,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -176318,7 +176830,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -176339,6 +176851,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 17
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 8
             }
           ]
         }
@@ -178275,7 +178791,7 @@
             }
           ],
           "firstSeenDate": "2026-12-19",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-19",
@@ -178292,6 +178808,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 8
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -182996,7 +183516,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -183116,6 +183636,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -183332,7 +183856,7 @@
             }
           ],
           "firstSeenDate": "2026-10-31",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-10-31",
@@ -183524,6 +184048,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 2
             }
           ]
@@ -184834,7 +185362,7 @@
     {
       "seriesId": "634945",
       "seriesName": "乙女ゲームの悪役令嬢だと思っていたのにゾンビゲームなんて聞いてない",
-      "label": "ブシロードノベル",
+      "label": "スリーズノベル",
       "titles": [
         {
           "productUuid": "1e5f3fc3-7f30-435c-8f6b-191cf1977f19",
@@ -184843,8 +185371,8 @@
           "publisher": "ブシロードワークス",
           "priceBeforeTax": 1450,
           "priceAfterTax": 1595,
-          "synopsis": "断罪予定の悪役令嬢？  いいえ、（※正ヒロインが原因の）ゾンビパニックを浄化するアンデッドバスターですわ!!\n\n前世の知識を取り戻した公爵令嬢ヴィクトリアは、バッドエンドを迎える悪役令嬢としての運命から逃れるため、苦境を覆せるように小さい頃から努力を欠かさず、またヒロインのアンジェリカとはなるべく関わらないようにしていた。\n冤罪からの断罪イベントをどうにか回避、ひと安心したのも束の間、なんとゾンビが発生して学園を襲いに来て!?\n自分の身を守るために鍛錬していた《浄化の炎》は、ゾンビたちにも有効らしい。\nこうなったら、原作では隠しキャラだった聖騎士パトリック様にも力を借りて、ゾンビ禍を生き延びてみせます！\n乙女ゲー……ではなくゾンビゲームを戦い抜く、\n救世の令嬢無双アクション譚！",
-          "originalPublicationDate": null,
+          "synopsis": "ヒロイン、感染——\n\n前世の知識を取り戻した公爵令嬢ヴィクトリアは、バッドエンドを迎える悪役令嬢としての運命から逃れるため、苦境を覆せるように小さい頃から努力を欠かさず、またヒロインのアンジェリカとはなるべく関わらないようにしていた。\n冤罪からの断罪イベントをどうにか回避、ひと安心したのも束の間、なんとゾンビが発生して学園を襲いに来て!?\n自分の身を守るために鍛錬していた《浄化の炎》は、ゾンビたちにも有効らしい。\nこうなったら、原作では隠しキャラだった聖騎士パトリック様にも力を借りて、ゾンビ禍を生き延びてみせます！\n乙女ゲー……ではなくゾンビゲームを戦い抜く、\n救世の令嬢無双アクション譚！",
+          "originalPublicationDate": "2027-01-08",
           "saleDate": "2027-01-08",
           "staff": [
             {
@@ -184857,7 +185385,7 @@
             }
           ],
           "firstSeenDate": "2026-11-03",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-03",
@@ -185037,6 +185565,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -185055,8 +185587,8 @@
           "publisher": "ブシロードワークス",
           "priceBeforeTax": 1400,
           "priceAfterTax": 1540,
-          "synopsis": "都合のいい異世界？ そんなものはない！\n\n異世界で美少女だらけのハーレムや冒険を夢見るタカダはネットで見た異世界へ行く方法を片っ端から試していた。\n当然の如く失敗を重ね、九十九個目の方法もただ全裸になっただけの奇行に終わり、ひたすら嘆くタカダのもとに現れたのはもふもふかわいい獣人の少女クムクムだった。\n本物の獣人に喜んだのも束の間、「獣人というのはなー！　差別用語なんだよ！」と小一時間全裸のまま説教されることに。\n促されるままジャガイモを体に巻き付け、いざ待望の異世界へ――。\nところが召喚直後から言葉が通じなかったり、いきなり解剖されかけたりと思い描いていた異世界とは全然違う！？\nどんな展開が待ち受けようとも、ハッピーな異世界ライフを送ってみせる！",
-          "originalPublicationDate": null,
+          "synopsis": "都合のいい異世界？ そんなものはない！\n\n都合のいい異世界で美少女だらけのハーレムや冒険を夢見るタカダはネットで見た異世界へ行く方法を片っ端から試していた。\n当然の如く失敗を重ね、九十九個目の方法もただ全裸になっただけの奇行に終わり、ひたすら嘆くタカダのもとに現れたのはもふもふかわいい獣人の少女クムクムだった。\n本物の獣人に喜んだのも束の間、「獣人というのはなー！　差別用語なんだよ！」と小一時間全裸のまま説教されることに。\n促されるままジャガイモを体に巻き付け、いざ待望の異世界へ――。\nところが召喚直後から言葉が通じなかったり、いきなり解剖されかけたりと思い描いていた異世界とは全然違う！？\nどんな展開が待ち受けようとも、ハッピーな異世界ライフを送ってみせる！",
+          "originalPublicationDate": "2027-01-08",
           "saleDate": "2027-01-08",
           "staff": [
             {
@@ -185069,7 +185601,7 @@
             }
           ],
           "firstSeenDate": "2026-11-03",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-03",
@@ -185249,6 +185781,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -188457,7 +188993,7 @@
             }
           ],
           "firstSeenDate": "2026-11-07",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-07",
@@ -188622,6 +189158,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -188653,7 +189193,7 @@
             }
           ],
           "firstSeenDate": "2026-11-07",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-07",
@@ -188818,6 +189358,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -188849,7 +189393,7 @@
             }
           ],
           "firstSeenDate": "2026-11-07",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-07",
@@ -189014,6 +189558,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -189045,7 +189593,7 @@
             }
           ],
           "firstSeenDate": "2026-11-07",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-07",
@@ -189209,6 +189757,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -191110,7 +191662,7 @@
             }
           ],
           "firstSeenDate": "2026-12-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-21",
@@ -191118,6 +191670,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -191267,7 +191823,7 @@
             }
           ],
           "firstSeenDate": "2026-12-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-21",
@@ -191276,6 +191832,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -193140,7 +193700,7 @@
             }
           ],
           "firstSeenDate": "2026-11-13",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-13",
@@ -193280,6 +193840,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -194977,7 +195541,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -195006,6 +195570,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 8
             }
           ]
         }
@@ -196313,7 +196881,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -196434,6 +197002,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -196465,7 +197037,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -196586,6 +197158,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -196617,7 +197193,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -196738,6 +197314,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -196769,7 +197349,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -196890,6 +197470,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -196921,7 +197505,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -197042,6 +197626,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -197073,7 +197661,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -197194,6 +197782,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 3
             }
           ]
         }
@@ -197225,7 +197817,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -197346,6 +197938,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -197377,7 +197973,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -197497,6 +198093,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -197529,7 +198129,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -197650,6 +198250,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -197681,7 +198285,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -197802,6 +198406,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -197833,7 +198441,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -197954,6 +198562,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -197985,7 +198597,7 @@
             }
           ],
           "firstSeenDate": "2026-11-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-18",
@@ -198105,6 +198717,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -199725,7 +200341,7 @@
             }
           ],
           "firstSeenDate": "2026-11-20",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-20",
@@ -199837,6 +200453,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -199865,7 +200485,7 @@
             }
           ],
           "firstSeenDate": "2026-11-20",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-20",
@@ -199977,6 +200597,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -200009,7 +200633,7 @@
             }
           ],
           "firstSeenDate": "2026-11-20",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-20",
@@ -200122,6 +200746,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -201304,7 +201932,7 @@
             }
           ],
           "firstSeenDate": "2026-11-25",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-25",
@@ -201397,6 +202025,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -201432,7 +202064,7 @@
             }
           ],
           "firstSeenDate": "2026-11-25",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-25",
@@ -201525,6 +202157,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -201556,7 +202192,7 @@
             }
           ],
           "firstSeenDate": "2026-11-25",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-25",
@@ -201649,6 +202285,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -201684,7 +202324,7 @@
             }
           ],
           "firstSeenDate": "2026-11-25",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-25",
@@ -201777,6 +202417,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -201808,7 +202452,7 @@
             }
           ],
           "firstSeenDate": "2026-11-25",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-25",
@@ -201901,6 +202545,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -201932,7 +202580,7 @@
             }
           ],
           "firstSeenDate": "2026-11-25",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-25",
@@ -202024,6 +202672,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -203520,7 +204172,7 @@
             }
           ],
           "firstSeenDate": "2026-11-28",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-28",
@@ -203601,6 +204253,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -203632,7 +204288,7 @@
             }
           ],
           "firstSeenDate": "2026-11-28",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-28",
@@ -203713,6 +204369,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -203744,7 +204404,7 @@
             }
           ],
           "firstSeenDate": "2026-11-28",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-28",
@@ -203825,6 +204485,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 5
             }
           ]
         }
@@ -203860,7 +204524,7 @@
             }
           ],
           "firstSeenDate": "2026-11-30",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-11-30",
@@ -203933,6 +204597,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 4
             }
           ]
         }
@@ -204800,7 +205468,7 @@
             }
           ],
           "firstSeenDate": "2026-12-01",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-01",
@@ -204869,6 +205537,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -204900,7 +205572,7 @@
             }
           ],
           "firstSeenDate": "2026-12-01",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-01",
@@ -204969,6 +205641,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -205000,7 +205676,7 @@
             }
           ],
           "firstSeenDate": "2026-12-01",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-01",
@@ -205069,6 +205745,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -205100,7 +205780,7 @@
             }
           ],
           "firstSeenDate": "2026-12-01",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-01",
@@ -205168,6 +205848,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -205200,7 +205884,7 @@
             }
           ],
           "firstSeenDate": "2026-12-01",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-01",
@@ -205268,6 +205952,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -206689,7 +207377,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -206709,6 +207397,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -208077,7 +208769,7 @@
             }
           ],
           "firstSeenDate": "2026-12-08",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-08",
@@ -208133,6 +208825,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -208165,7 +208861,7 @@
             }
           ],
           "firstSeenDate": "2026-12-08",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-08",
@@ -208221,6 +208917,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -208257,7 +208957,7 @@
             }
           ],
           "firstSeenDate": "2026-12-08",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-08",
@@ -208314,6 +209014,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -208345,7 +209049,7 @@
             }
           ],
           "firstSeenDate": "2026-12-08",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-08",
@@ -208402,6 +209106,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -208433,7 +209141,7 @@
             }
           ],
           "firstSeenDate": "2026-12-08",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-08",
@@ -208490,6 +209198,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -208521,7 +209233,7 @@
             }
           ],
           "firstSeenDate": "2026-12-08",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-08",
@@ -208577,6 +209289,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -209725,7 +210441,7 @@
             }
           ],
           "firstSeenDate": "2026-12-09",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-09",
@@ -209778,6 +210494,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -209809,7 +210529,7 @@
             }
           ],
           "firstSeenDate": "2026-12-09",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-09",
@@ -209862,6 +210582,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -209893,7 +210617,7 @@
             }
           ],
           "firstSeenDate": "2026-12-09",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-09",
@@ -209946,6 +210670,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -209977,7 +210705,7 @@
             }
           ],
           "firstSeenDate": "2026-12-09",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-09",
@@ -210029,6 +210757,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -210177,7 +210909,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -210226,6 +210958,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -210257,7 +210993,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -210306,6 +211042,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 6
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -210341,7 +211081,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -210390,6 +211130,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 4
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -210421,7 +211165,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -210470,6 +211214,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 3
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 6
             }
           ]
         }
@@ -210501,7 +211249,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -210550,6 +211298,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 6
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 6
             }
           ]
         }
@@ -210581,7 +211333,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -210630,6 +211382,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 3
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -210661,7 +211417,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -210709,6 +211465,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -210741,7 +211501,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -210790,6 +211550,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -210821,7 +211585,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -210870,6 +211634,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 3
             }
           ]
         }
@@ -210901,7 +211669,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -210950,6 +211718,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -210981,7 +211753,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -211030,6 +211802,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 4
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -211061,7 +211837,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -211110,6 +211886,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 4
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 6
             }
           ]
         }
@@ -211141,7 +211921,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -211190,6 +211970,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -211221,7 +212005,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -211270,6 +212054,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -211301,7 +212089,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -211350,6 +212138,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -211381,7 +212173,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -211430,6 +212222,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -211461,7 +212257,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -211510,6 +212306,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -211545,7 +212345,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -211594,6 +212394,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -211625,7 +212429,7 @@
             }
           ],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -211674,6 +212478,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -211696,7 +212504,7 @@
           "saleDate": null,
           "staff": [],
           "firstSeenDate": "2026-12-10",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-10",
@@ -211744,6 +212552,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -212412,7 +213224,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -212456,6 +213268,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 1
             }
           ]
@@ -212488,7 +213304,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -212533,6 +213349,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -212564,7 +213384,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -212609,6 +213429,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 4
             }
           ]
         }
@@ -212640,7 +213464,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -212685,6 +213509,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 3
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -212716,7 +213544,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -212761,6 +213589,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 4
             }
           ]
         }
@@ -212792,7 +213624,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -212837,6 +213669,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 4
             }
           ]
         }
@@ -212868,7 +213704,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -212912,6 +213748,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -212944,7 +213784,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -212988,6 +213828,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -213020,7 +213864,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -213065,6 +213909,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -213096,7 +213944,7 @@
             }
           ],
           "firstSeenDate": "2026-12-11",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-11",
@@ -213141,6 +213989,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -213432,7 +214284,7 @@
             }
           ],
           "firstSeenDate": "2026-12-12",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-12",
@@ -213473,6 +214325,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -213504,7 +214360,7 @@
             }
           ],
           "firstSeenDate": "2026-12-12",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-12",
@@ -213545,6 +214401,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 5
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 4
             }
           ]
         }
@@ -213628,7 +214488,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -213657,6 +214517,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 3
             }
           ]
         }
@@ -213688,7 +214552,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -213717,6 +214581,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 3
             }
           ]
         }
@@ -213748,7 +214616,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -213777,6 +214645,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 5
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
             }
           ]
         }
@@ -213808,7 +214680,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -213837,6 +214709,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -213868,7 +214744,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -213896,6 +214772,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -213928,7 +214808,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -213956,6 +214836,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -213988,7 +214872,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -214016,6 +214900,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -214048,7 +214936,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -214076,6 +214964,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -214108,7 +215000,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -214136,6 +215028,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -214168,7 +215064,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -214196,6 +215092,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -214228,7 +215128,7 @@
             }
           ],
           "firstSeenDate": "2026-12-15",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-15",
@@ -214256,6 +215156,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -214444,7 +215348,7 @@
             }
           ],
           "firstSeenDate": "2026-12-16",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-16",
@@ -214469,6 +215373,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 5
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -214500,7 +215408,7 @@
             }
           ],
           "firstSeenDate": "2026-12-16",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-16",
@@ -214525,6 +215433,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -214556,7 +215468,7 @@
             }
           ],
           "firstSeenDate": "2026-12-16",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-16",
@@ -214580,6 +215492,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -214612,7 +215528,7 @@
             }
           ],
           "firstSeenDate": "2026-12-16",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-16",
@@ -214636,6 +215552,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -214668,7 +215588,7 @@
             }
           ],
           "firstSeenDate": "2026-12-16",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-16",
@@ -214692,6 +215612,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -214724,7 +215648,7 @@
             }
           ],
           "firstSeenDate": "2026-12-16",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-16",
@@ -214748,6 +215672,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -214780,7 +215708,7 @@
             }
           ],
           "firstSeenDate": "2026-12-16",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-16",
@@ -214804,6 +215732,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -214836,7 +215768,7 @@
             }
           ],
           "firstSeenDate": "2026-12-16",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-16",
@@ -214860,6 +215792,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -214892,7 +215828,7 @@
             }
           ],
           "firstSeenDate": "2026-12-16",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-16",
@@ -214916,6 +215852,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -214948,7 +215888,7 @@
             }
           ],
           "firstSeenDate": "2026-12-16",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-16",
@@ -214972,6 +215912,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -215056,7 +216000,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -215077,6 +216021,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -215108,7 +216056,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -215128,6 +216076,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 2
             }
           ]
@@ -215160,7 +216112,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -215181,6 +216133,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -215212,7 +216168,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -215233,6 +216189,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 3
             }
           ]
         }
@@ -215264,7 +216224,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -215284,6 +216244,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 1
             }
           ]
@@ -215316,7 +216280,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -215336,6 +216300,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -215368,7 +216336,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -215388,6 +216356,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -215420,7 +216392,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -215441,6 +216413,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 8
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 6
             }
           ]
         }
@@ -215472,7 +216448,7 @@
             }
           ],
           "firstSeenDate": "2026-12-18",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-18",
@@ -215492,6 +216468,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -215568,7 +216548,7 @@
             }
           ],
           "firstSeenDate": "2026-12-19",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-19",
@@ -215585,6 +216565,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 17
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 10
             }
           ]
         }
@@ -215616,7 +216600,7 @@
             }
           ],
           "firstSeenDate": "2026-12-19",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-19",
@@ -215633,6 +216617,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 3
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 4
             }
           ]
         }
@@ -215676,7 +216664,7 @@
             }
           ],
           "firstSeenDate": "2026-12-19",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-19",
@@ -215692,6 +216680,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -215728,7 +216720,7 @@
             }
           ],
           "firstSeenDate": "2026-12-19",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-19",
@@ -215744,6 +216736,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -215776,7 +216772,7 @@
             }
           ],
           "firstSeenDate": "2026-12-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-21",
@@ -215784,6 +216780,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -215816,7 +216816,7 @@
             }
           ],
           "firstSeenDate": "2026-12-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-21",
@@ -215824,6 +216824,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -215856,7 +216860,7 @@
             }
           ],
           "firstSeenDate": "2026-12-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-21",
@@ -215864,6 +216868,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -215896,7 +216904,7 @@
             }
           ],
           "firstSeenDate": "2026-12-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-21",
@@ -215904,6 +216912,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -215936,7 +216948,7 @@
             }
           ],
           "firstSeenDate": "2026-12-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-21",
@@ -215944,6 +216956,10 @@
             },
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -215976,7 +216992,7 @@
             }
           ],
           "firstSeenDate": "2026-12-21",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-21",
@@ -215985,6 +217001,10 @@
             {
               "date": "2026-12-22",
               "reservationNumber": 2
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -216016,10 +217036,14 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -216052,11 +217076,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -216088,10 +217116,14 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -216124,11 +217156,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -216160,10 +217196,14 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -216196,11 +217236,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 33
             }
           ]
         }
@@ -216232,11 +217276,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -216255,7 +217303,7 @@
           "priceBeforeTax": 1600,
           "priceAfterTax": 1760,
           "synopsis": "農地改革＆モフモフ保護が仕事って最高！　でも上司の告白は想定外です!!男爵令嬢シェリナは土壌研究の成果を王太子に奪われ国外追放、魔獣の森に捨てられてしまう。\nもう恋なんてしない！\nシェリナは拾った白い子猫ニアと生きていこうと決意――だが魔獣に襲われ辿り着いたのは隣国の幻獣保護施設だった！\nそこで働くことを懇願したシェリナは、幻獣のための農地改革をすることに！\nしかし様々な困難を助けてくれる副施設長ヴィルステッドに、「シェリナのことが好きだ」と告げられてしまい……悩むシェリナだがニアの特大秘密も判明して!?\n\n【電子特別版】\nシェリナはヴィルステッドと幻獣保護施設から近い町を訪れる。\n二人で散策を楽しんでいると、いつもより甘いヴィルステッドに、シェリナはキドキが止まらなくなって……？\n「君と過ごす時間が何よりも幸せだ」\n特別書き下ろし短編『真っ赤な林檎と恋心』を収録！",
-          "originalPublicationDate": null,
+          "originalPublicationDate": "2027-01-12",
           "saleDate": "2027-01-12",
           "staff": [
             {
@@ -216268,10 +217316,14 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -216291,7 +217343,7 @@
           "priceBeforeTax": 1550,
           "priceAfterTax": 1705,
           "synopsis": "地味なドレスはお洒落にリメイク、ネイルは魔法で開発しちゃいます!?女子高生・美桜はある日、気づくと家族に虐げられている令嬢・ルシェラになっていた！　これって転生ってこと？\nどんな逆境もコミュ力と前向きさで跳ね返し、周囲を巻き込みながら異世界生活を満喫していた矢先、孤高の王子・アレクシオに出会う。\n\n「鏡の前で『今日も俺は格好良い！』って言うのを日課にしてみたら？」\n「嫌すぎる」\n\n警戒していたアレクシオも美桜の底抜けの明るさに触れて次第に心を開いていき――\nギャルパワーで最強に可愛い異世界人生、開幕！",
-          "originalPublicationDate": null,
+          "originalPublicationDate": "2027-01-12",
           "saleDate": "2027-01-12",
           "staff": [
             {
@@ -216304,11 +217356,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -216327,7 +217383,7 @@
           "priceBeforeTax": 1550,
           "priceAfterTax": 1705,
           "synopsis": "愛してくれない人も国も捨ててきたら、大事にしてくれる人に出会いました。病弱な妹フェデリーカに代わり聖女となったエルシーリア。\nしかし婚約者の第一王子ジルベルトと妹の密会現場を目撃し、彼は聖女を魔竜の生贄にするために優しくしていたのだと知る。\n――もう未練はない。全部捨ててしまおう。\n道中出会った世話焼きでお人好しな王子フェリクスと共に隣国へ。\n彼の国を乗っ取ろうとする闇魔法使いの狙いも魔竜と聞き……。\n「エルシーはもっと自分を大切にして」\nこの力、あなたのために使いたい。救国キャンセルのラブファンタジー。\n\n【電子特別版】\n王宮の庭でショコラと戯れるエルシーリアを眺めていたフェリクスは、ぽつりとつぶやいた。\n「エルシー今日も可愛いな……」\nそして彼女との出会いを思い返していた――。\n書き下ろしショートストーリー『騒動のその後で　～それからのフェリクス～』を収録！",
-          "originalPublicationDate": null,
+          "originalPublicationDate": "2027-01-12",
           "saleDate": "2027-01-12",
           "staff": [
             {
@@ -216340,10 +217396,14 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
+              "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
               "reservationNumber": 0
             }
           ]
@@ -216363,7 +217423,7 @@
           "priceBeforeTax": 1700,
           "priceAfterTax": 1870,
           "synopsis": "「俺の傍で、笑っていろ」回帰する幼女×娘にだけベタ甘公爵の義家族物語！回帰して人生を繰り返す自称十二歳（本当は五歳）のリディは、何度も不幸な死を迎えた経験から二度と養女にはならない――\nそう決めていたはずが、ひょんなことからラヴァルディ公爵レナートの娘になってしまう！　\nぶっきらぼうで強面の公爵にびびり散らすリディだが\n\n「……パパと呼べ。俺の傍を離れるな」\n\n口調は怖いのにめちゃくちゃ甘やかしてくるんですけど!?　\nそうして本当の父娘のように溺愛されて過ごすうち、リディは今度こそ回帰したくないと願うようになり!?",
-          "originalPublicationDate": null,
+          "originalPublicationDate": "2027-01-12",
           "saleDate": "2027-01-12",
           "staff": [
             {
@@ -216376,11 +217436,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -216412,11 +217476,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -216444,11 +217512,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 3
             }
           ]
         }
@@ -216480,11 +217552,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 1
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -216516,11 +217592,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -216552,11 +217632,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -216588,11 +217672,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 4
             }
           ]
         }
@@ -216624,11 +217712,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
@@ -216660,11 +217752,15 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 2
             }
           ]
         }
@@ -216696,11 +217792,423 @@
             }
           ],
           "firstSeenDate": "2026-12-22",
-          "lastSeenOnScheduleDate": "2026-12-22",
+          "lastSeenOnScheduleDate": "2026-12-23",
           "reservationHistory": [
             {
               "date": "2026-12-22",
               "reservationNumber": 0
+            },
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "645835",
+      "seriesName": "万年Eランクのモブ冒険者、うっかり聖剣を投げた結果、最強のクランを作ってしまう～ぐーたらライフのはずが、周囲がやたら真の最強勇者と崇めてくる～",
+      "label": "グラストNOVELS",
+      "titles": [
+        {
+          "productUuid": "1d4f71ae-05e3-47ee-b08b-4d0ef2df991d",
+          "titleName": "万年Eランクのモブ冒険者、うっかり聖剣を投げた結果、最強のクランを作ってしまう～ぐーたらライフのはずが、周囲がやたら真の最強勇者と崇めてくる～【SS付き】",
+          "lightNovelType": "ラノベ",
+          "publisher": "スターツ出版",
+          "priceBeforeTax": 1480,
+          "priceAfterTax": 1628,
+          "synopsis": "冒険者パーティから追放された万年Eランクのノア。面倒事を嫌い、ほどほどに稼いでは酒場で過ごす毎日を送っていた。しかしある日、瀕死の少女リナを助けたことで勇者と勘違いされ、人生が一変!?　Aランク以上の実力を持つリナは、ノアの何気ない言動を「真の勇者ゆえの考え」と勝手に深読み。勘違いした彼女が陰で奔走した結果、ノアは様々な問題を解決し、ワイバーン討伐や四天王撃破の功績まで手にしてしまう。しかも、何気なく放り投げた剣は勇者にしか扱えない聖剣で…!?　そんなノアの評判は瞬く間に広まり、領主や勇者候補までもが続々と集結。ひっそり暮らしたいのに、気付けば一大クランのマスターにして「真の勇者」と崇められる存在となっていて――!?　モブ冒険者が周囲から勝手に英雄視されていく、勘違い成り上がりファンタジー！",
+          "originalPublicationDate": "2026-12-25",
+          "saleDate": "2026-12-25",
+          "staff": [
+            {
+              "name": "空野進",
+              "role": "著"
+            },
+            {
+              "name": "中西達哉",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "645972",
+      "seriesName": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+      "label": "グラストNOVELS",
+      "titles": [
+        {
+          "productUuid": "2b860f8e-edf4-4684-a294-13660b1c7ae3",
+          "titleName": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる２【SS付き】",
+          "lightNovelType": "ラノベ",
+          "publisher": "スターツ出版",
+          "priceBeforeTax": 1480,
+          "priceAfterTax": 1628,
+          "synopsis": "2027年1月よりＴＶアニメ放送開始！\n\n平凡な人生を事故で終え、1000年の寿命を持つエルフに転生したリース。前世の後悔から100年間魔術を極め続けた彼は、人間にもエルフにも到達できない最強の境地へと至り、魔王討伐を成し遂げる。やがて友や弟子、そしてミノリとの別れを経たリースは、再び人の住む世界へ。そこで出会ったのは、自らの名を冠し神と崇める宗教――リース教だった。瘴気に侵された人々を救うため、自身の命を削ることも厭わないシスターたち。しかしその献身は、いつしか信仰に縛られた危ういものへと変わりつつあった。その在り方に違和感を覚えたリースは、自ら生み出した伝説と向き合うため、歪んだ信仰を正すことを決意する――！\n数多の出会いと別れを重ねる転生エルフが紡ぐ、異世界旅ファンタジー第2巻！",
+          "originalPublicationDate": "2026-12-25",
+          "saleDate": "2026-12-25",
+          "staff": [
+            {
+              "name": "榊原モンショー",
+              "role": "著"
+            },
+            {
+              "name": "kanco",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "645836",
+      "seriesName": "侯爵家三男は快適に暮らしたい。～前世知識を使って趣味のものづくりに没頭していたら、異世界の常識を塗り替えていました～",
+      "label": "グラストNOVELS",
+      "titles": [
+        {
+          "productUuid": "90e559ab-6e25-4411-a47a-24014ffcc6bc",
+          "titleName": "侯爵家三男は快適に暮らしたい。～前世知識を使って趣味のものづくりに没頭していたら、異世界の常識を塗り替えていました～【SS付き】",
+          "lightNovelType": "ラノベ",
+          "publisher": "スターツ出版",
+          "priceBeforeTax": 1480,
+          "priceAfterTax": 1628,
+          "synopsis": "侯爵家に転生したフィン・ローゼン。前世で当たり前だったものが存在しない異世界で、「もっと便利に、もっと快適に暮らせるはず！」と物足りない生活を改善するためにものづくりを始める。魔導回路や魔法陣の調整に天才的な才能を発揮したフィンは、暑い夏を乗り切る冷却装置や令嬢たちを虜にする美容家電など、前世知識を活かした便利すぎる魔導具を次々と開発！　快適さを追求するフィンの飽くなき探究心から生まれた発明は、貴族社会で評判となり、やがて王家にまで広がっていき!?　しかし本人は名声や利益には興味ゼロ。家族や親友に囲まれながら今日も趣味のものづくりに励んでいたある日、自分と同じく前世の記憶を持つ者の痕跡を知ることになり――。\n無自覚な天才魔道具師の、異世界ものづくりファンタジー！",
+          "originalPublicationDate": "2026-12-25",
+          "saleDate": "2026-12-25",
+          "staff": [
+            {
+              "name": "西悠希",
+              "role": "著"
+            },
+            {
+              "name": "ゆーにっと",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "598516",
+      "seriesName": "災厄はどこにいる？",
+      "label": "グラストNOVELS",
+      "titles": [
+        {
+          "productUuid": "abb5cd41-7828-4b21-9ad1-2e7b88c1df56",
+          "titleName": "災厄はどこにいる？２【SS付き】",
+          "lightNovelType": "ラノベ",
+          "publisher": "スターツ出版",
+          "priceBeforeTax": 1580,
+          "priceAfterTax": 1738,
+          "synopsis": "全ての占星術師が凶兆を映した“災厄”である赤子・ラウハを保護して三か月。元騎士ゴレスと占星術師シャーリーは追手を逃れ、ラウハと穏やかな日々を過ごしていた。愛情を一身に受けてすくすくと育つラウハ。\nそしてついに――「まぅま……ママ！」とシャーリーを呼ぶようになる。世界中が災厄と恐れる存在。けれど二人にとってラウハは、かけがえのない家族だった。\nしかし幸せな日々も束の間、ラウハが王家の傭兵に連れ去られてしまう。家族を奪われたゴレスとシャーリーはその行方を追うが、背後では災厄をめぐる陰謀が動き出していた。そしてついに、戦いの最中ラウハの“災厄の力”が暴走してしまい…!?\nたとえ世界を敵に回しても、二人にとってラウハは大切な家族。その小さな手を離さないため、ゴレスとシャーリーは親としての覚悟を胸に戦場へ身を投じていく——！",
+          "originalPublicationDate": "2026-12-25",
+          "saleDate": "2026-12-25",
+          "staff": [
+            {
+              "name": "らむなべ",
+              "role": "著"
+            },
+            {
+              "name": "東西",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "645977",
+      "seriesName": "公爵令嬢は地下にいる",
+      "label": "サーガフォレスト",
+      "titles": [
+        {
+          "productUuid": "3a2ca5b7-4a1f-4e99-a711-bd24be3233a2",
+          "titleName": "公爵令嬢は地下にいる～生贄として捧げられた少女が、国の秘密を暴いて幸せを取り戻すまで～",
+          "lightNovelType": "新文芸",
+          "publisher": "一二三書房",
+          "priceBeforeTax": 1800,
+          "priceAfterTax": 1980,
+          "synopsis": "全てを奪われた少女たちが、国の秘密へと立ち向かう――。静かな地下室から始まる、自らの手で運命を変える絆のファンタジー！華やかな学園主催の夜会の最中、王子から理不尽な婚約破棄を突きつけられ、冷たい地下牢に幽閉された公爵令嬢エレノア。\n絶望する彼女の前に現れたのは、顔を布面で隠した学園の召使ミラだった。\n図書室の隠し地下室へと匿われ、身分を超えて密やかに友情を深める二人。\n現状を打開するため、様々な策を講じる二人だが、それは次第に国の秘密に迫り――？ \n静かな地下室から始まる、少女たちが運命を変える絆のファンタジー。",
+          "originalPublicationDate": null,
+          "saleDate": "2027-01-15",
+          "staff": [
+            {
+              "name": "真昼",
+              "role": "著者"
+            },
+            {
+              "name": "藤実なんな",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "645976",
+      "seriesName": "王都の森の騎士団で事務員になりました",
+      "label": "サーガフォレスト",
+      "titles": [
+        {
+          "productUuid": "3cee3ea1-de6a-452f-96b1-4dd3e621654d",
+          "titleName": "王都の森の騎士団で事務員になりました～昼食と溺愛付きのお仕事です～１【電子版共通特典付き】",
+          "lightNovelType": "新文芸",
+          "publisher": "一二三書房",
+          "priceBeforeTax": 1800,
+          "priceAfterTax": 1980,
+          "synopsis": "第6回⼀⼆三書房WEB⼩説⼤賞《銀賞》 受賞作！ 健気な騎士団事務員×過保護な最推し騎士の溺愛お仕事ファンタジー！前騎士団長の父を亡くし、冷酷な叔父に生家を追い出されたアシュリー。\nすべてを失った彼女は、幼い頃からの憧れだった『王都の森の騎士団』で事務員として働くことに。\n慣れない雑務に奮闘していたある日、アシュリーは敷地内で魔物に襲われかけ、フード姿の同期騎士レイに救われる。\nそれを機に、食堂の美味しいランチを分け合う『ご飯友達』になった二人だが……。\nなんとレイの正体は、アシュリーが憧れてやまない騎士団のスター『緑陰の騎士』レナードで――!?\n健気な騎士団事務員×過保護な最推し騎士の溺愛お仕事ファンタジー！",
+          "originalPublicationDate": null,
+          "saleDate": "2027-01-15",
+          "staff": [
+            {
+              "name": "岩上翠",
+              "role": "著者"
+            },
+            {
+              "name": "さらちよみ",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "645975",
+      "seriesName": "その継母、最強につき。",
+      "label": "サーガフォレスト",
+      "titles": [
+        {
+          "productUuid": "66ceab8a-644b-4d0b-afed-264c0d2a2eba",
+          "titleName": "その継母、最強につき。～義娘を虐げる継母に憑依した最強悪魔ですが、呪われた義娘が可愛すぎたので助けて溺愛することにしました～１",
+          "lightNovelType": "新文芸",
+          "publisher": "一二三書房",
+          "priceBeforeTax": 1800,
+          "priceAfterTax": 1980,
+          "synopsis": "第7回⼀⼆三書房WEB⼩説⼤賞《奨励賞》 受賞作！ 嫌われ継母に憑依した最強悪魔の痛快子育てファンタジー！魔界で三千年間ワンオペ激務をこなしてきた上級悪魔カミラ。\n彼女はある日、人間界の嫌われ公爵夫人に憑依してしまう。\n「これからは夫人として不労所得で自由に暮らす！」\nそう決意したカミラだったが、三歳の義娘ルーナの天使のような可愛さに心を撃ち抜かれてしまい――!?\nルーナを蝕む呪いを解き、愛娘のために規格外の力で領地を改革していたら、なぜか周囲から『聖女』として崇められる事態に！\nさらに、カミラを嫌っていたはずの夫、聖騎士団長アレクシスの態度も変わりはじめて……？\n義娘を愛する最強継母の、痛快＆ほのぼの子育てファンタジー！",
+          "originalPublicationDate": null,
+          "saleDate": "2027-01-15",
+          "staff": [
+            {
+              "name": "風野　フウ",
+              "role": "著者"
+            },
+            {
+              "name": "ニナハチ",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "577470",
+      "seriesName": "婚約破棄を突きつけているのは王子なのに、どうして王子が泣いているのですか？",
+      "label": "サーガフォレスト",
+      "titles": [
+        {
+          "productUuid": "ab193d48-7b5c-4ee7-821c-d7e9af42b634",
+          "titleName": "婚約破棄を突きつけているのは王子なのに、どうして王子が泣いているのですか？２",
+          "lightNovelType": "新文芸",
+          "publisher": "一二三書房",
+          "priceBeforeTax": 1800,
+          "priceAfterTax": 1980,
+          "synopsis": "「貴方を一生守る権利を私に下さい。」 年下王子からの一途な溺愛ストーリー感動のフィナーレ！バスチアン王子の姉ルーヴェナの代わりに東の「香流国」へ向かうことになったユーリットと王子。二人は香流国行きの豪華客船で魔魚に襲撃され、海に投げ出されそうになったところを見知らぬ白髪の男性に助けられる。\n無事に香流国へ到着したユーリット達は来賓として招かれた宴で、助けてくれた白髪の男性と再会することに。しかし、彼は香流国の王弟であり、ユーリットのことを自身の「番」だと宣言して皆の前で求婚を迫ってきたのだった。\n様々な苦難を乗り越えた先に待っている二人の未来は……！年下王子からの一途な溺愛ストーリー堂々完結！",
+          "originalPublicationDate": null,
+          "saleDate": "2027-01-15",
+          "staff": [
+            {
+              "name": "霜月 零",
+              "role": "著者"
+            },
+            {
+              "name": "ゆき 哉",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "646434",
+      "seriesName": "引きこもり令嬢と呼ばれていますが、自由を謳歌しています",
+      "label": "Celicaノベルス",
+      "titles": [
+        {
+          "productUuid": "983af707-998b-4321-a399-b678331dfa46",
+          "titleName": "引きこもり令嬢と呼ばれていますが、自由を謳歌しています",
+          "lightNovelType": "新文芸",
+          "publisher": "TOブックス",
+          "priceBeforeTax": 1360,
+          "priceAfterTax": 1496,
+          "synopsis": "電子書籍先行で登場！\nコミカライズ企画進行中！\n\n「ありのままの君のこと、もっと教えて？」\n（口説かれているわけじゃないわよね……？）\n\n引きこもり鈍感令嬢×初めて愛を知った侯爵令息、恋愛初心者な二人のじれじれラブファンタジー！\n\n\n婚約申し込みが人違いだったと即撤回された伯爵令嬢クラウディアは悩んでいた。\n早く領地に帰りたいのに、これでは傷心と誤解されて家族に新たなお見合いを設定されてしまう。\n親友に相談したら、彼女の兄である侯爵令息アーネストが恋人のふりをしてくれることに。\n仕事中毒が原因で最近婚約を解消した彼なら、醜聞にもならないという。\nこれで今まで通り、結婚話に煩わされず引きこもり生活を送れる！\n趣味全開な姿を見せても微笑んで受け入れてくれて、良い友人ができたと内心ほくほく。\nところが、高頻度でデートに誘われたり、プレゼントを贈られたりと、まるで本物の婚約者のように扱われて――？\n引きこもり鈍感令嬢×初めて愛を知った侯爵令息、恋愛初心者な二人のじれじれラブファンタジー！",
+          "originalPublicationDate": null,
+          "saleDate": "2027-03-01",
+          "staff": [
+            {
+              "name": "燈華",
+              "role": "著"
+            },
+            {
+              "name": "春野薫久",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "646429",
+      "seriesName": "バッドエンド目前のヒロインに転生した私、今世では恋愛するつもりがチートな兄が離してくれません⁉︎ファンブック",
+      "label": "Celicaノベルス",
+      "titles": [
+        {
+          "productUuid": "df240c36-ad2c-44dd-b5be-adf30a04a25e",
+          "titleName": "バッドエンド目前のヒロインに転生した私、今世では恋愛するつもりがチートな兄が離してくれません!?ファンブック",
+          "lightNovelType": "新文芸",
+          "publisher": "TOブックス",
+          "priceBeforeTax": 2000,
+          "priceAfterTax": 2200,
+          "synopsis": "アニメ化企画進行中！\n\nシリーズ累計180万部突破！（電子書籍を含む）\n\n『チート兄』ファンに捧げるファンブック誕生！\n\n\n①くまのみ鮭描き下ろし表紙イラスト\n②単行本表紙＆口絵カラーイラスト集\n③単行本表紙＆口絵ラフ集\n④関連商品イラストギャラリー\n⑤設定資料ギャラリー\n⑥琴子書き下ろしＳＳ\n⑦七星郁斗描き下ろし漫画\n⑧七星郁斗ドラマCDアフレコレポート漫画",
+          "originalPublicationDate": null,
+          "saleDate": "2027-03-01",
+          "staff": [
+            {
+              "name": "琴子",
+              "role": "著"
+            },
+            {
+              "name": "くまのみ鮭",
+              "role": "著"
+            },
+            {
+              "name": "七星郁斗",
+              "role": "著"
+            },
+            {
+              "name": "彩月つかさ",
+              "role": "著"
+            },
+            {
+              "name": "くまのみ鮭",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "436832",
+      "seriesName": "異世界転生したら辺境伯令嬢だった",
+      "label": "TOブックスノベル",
+      "titles": [
+        {
+          "productUuid": "23c3b8d1-46fe-4ddf-8cfd-4060a1bc6408",
+          "titleName": "異世界転生したら辺境伯令嬢だった～推しと共に生きる辺境生活～5",
+          "lightNovelType": "新文芸",
+          "publisher": "TOブックス",
+          "priceBeforeTax": 1360,
+          "priceAfterTax": 1496,
+          "synopsis": "「君を守る役目を、俺にくれないか？」\nひたむきな幸せインフルエンサーが愛と癒しをばら撒く、ほっこりバラ色スローライフ第５弾！\n書き下ろし番外編収録！\n\n\n数年ぶりに復活する秋の収穫祭に向け、ティアは大忙し。「推し」である両親の尊すぎる衣装の準備を進めつつ、自分も大地の女神へと祈りと喜びの歌を捧げる。\n神々しさと美しさにますます磨きをかける中、本格的な冬が到来すると、\n今度はお母様の里帰り先でも魔獣討伐隊に加護の歌を歌うことに。\nすると、傷ついた騎士たちを必死で助ける姿を見た\nギルバートから、“あなたの騎士になりたい”と真剣な顔で請われ……？\n「君を守る役目を、俺にくれないか？」\n季節はめぐり、二人の関係にもいよいよ変化が!?　ひたむきな幸せインフルエンサーが愛と癒しをばら撒く、ほっこりバラ色スローライフ第５弾！",
+          "originalPublicationDate": null,
+          "saleDate": "2027-03-10",
+          "staff": [
+            {
+              "name": "凪",
+              "role": "著"
+            },
+            {
+              "name": "ののまろ",
+              "role": "イラスト"
+            }
+          ],
+          "firstSeenDate": "2026-12-23",
+          "lastSeenOnScheduleDate": "2026-12-23",
+          "reservationHistory": [
+            {
+              "date": "2026-12-23",
+              "reservationNumber": 1
             }
           ]
         }
